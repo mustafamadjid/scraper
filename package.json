@@ -1,0 +1,13 @@
+{
+  "name": "scraper",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bun scraper.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "playwright": "^1.66.1"
+  }
+}
